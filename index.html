@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anashri Masale | Pure Natural Spices | Amravati</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <div class="logo-circle">Aश्री</div>
+                <div class="logo-text-group">
+                    <span class="logo-text">Anashri</span>
+                    <span class="logo-tag">अनश्री मसाले</span>
+                </div>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#quality">Quality</a></li>
+                <li><a href="#order">How to Order</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <a href="https://wa.me/917038237107" target="_blank" class="btn-nav">
+                    <i class="fab fa-whatsapp"></i> Order Now
+                </a>
+                <div class="hamburger" id="hamburger">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+             <div class="hero-image">
+    <img src="images/hero-products.png"
+         alt="Anashri Masale Collection">
+</div>   <p class="hero-subtitle">Pure Ingredients • Authentic Taste • Trusted Quality</p>
+                <h1>Anashri <span>अनश्री</span></h1>
+                <p class="hero-tagline">A Taste That Feels Like Home</p>
+                <p class="hero-desc">
+                    Vidarbha ki mitti se uthe pure masale. Artificial colour nahi, chemical nahi — 
+                    sirf asli swaad, parampara aur aapulki.
+                </p>
+                <div class="hero-btns">
+                    <a href="#products" class="btn btn-primary">Hamare Products</a>
+                    <a href="https://wa.me/917038237107" target="_blank" class="btn btn-outline">
+                        <i class="fab fa-whatsapp"></i> WhatsApp Order
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+<!-- PRODUCTS -->
+<section class="products" id="products">
+    <div class="container">
+
+        <div class="section-header">
+            <p class="section-subtitle">Our Range</p>
+            <h2 class="section-title">
+                Premium <span>Natural Masale</span>
+            </h2>
+            <div class="title-line"></div>
+            <p class="section-note">
+                100% Pure & Natural • Available in 100g | 250g | 500g
+            </p>
+        </div>
+
+        <div class="products-grid">
+
+            <!-- 1. Turmeric Powder -->
+            <div class="product-card" data-product="haldi">
+                <div class="product-img turmeric">
+                    <img src="images/turmeric.png"
+                         alt="Anashri Turmeric Powder">
+                    <span class="badge">Bestseller</span>
+                </div>
+
+                <div class="product-info">
+                    <h3>Turmeric Powder</h3>
+                    <p class="product-hindi">हळद पावडर</p>
+                    <p class="product-short">
+                        100% Pure & Natural turmeric with rich colour and aroma.
+                    </p>
+                    <div class="product-btns">
+                        <button class="btn-details"
+                            onclick="openModal('haldi')">
+                            Product Details
+                        </button>
+                        <a href="https://wa.me/917038237107?text=Haldi%20Powder%20order%20karna%20hai"
+                           target="_blank" class="btn-order">Order</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Red Chilli Powder -->
+            <div class="product-card" data-product="mirchi">
+                <div class="product-img chilli">
+                    <img src="images/red-chilli.png"
+                         alt="Anashri Red Chilli Powder">
+                </div>
+
+                <div class="product-info">
+                    <h3>Red Chilli Powder</h3>
+                    <p class="product-hindi">लाल तिखट</p>
+                    <p class="product-short">
+                        Fiery yet balanced heat from selected red chillies.
+                    </p>
+                    <div class="product-btns">
+                        <button class="btn-details"
+                            onclick="openModal('mirchi')">
+                            Product Details
+                        </button>
+                        <a href="https://wa.me/917038237107?text=Red%20Chilli%20Powder%20order%20karna%20hai"
+                           target="_blank" class="btn-order">Order</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Coriander-Cumin Powder -->
+            <div class="product-card" data-product="dhania">
+                <div class="product-img coriander">
+                    <img src="images/coriander.png"
+                         alt="Anashri Coriander Cumin Powder">
+                </div>
+
+                <div class="product-info">
+                    <h3>Coriander-Cumin Powder</h3>
+                    <p class="product-hindi">धणे-जिरे पावडर</p>
+                    <p class="product-short">
+                        Freshly ground coriander & cumin blend for everyday cooking.
+                    </p>
+                    <div class="product-btns">
+                        <button class="btn-details"
+                            onclick="openModal('dhania')">
+                            Product Details
+                        </button>
+                        <a href="https://wa.me/917038237107?text=Coriander%20Cumin%20Powder%20order%20karna%20hai"
+                           target="_blank" class="btn-order">Order</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Khada Masala -->
+            <div class="product-card" data-product="khada">
+                <div class="product-img khada">
+                    <img src="images/khada-masala.png"
+                         alt="Anashri Khada Masala">
+                </div>
+
+                <div class="product-info">
+                    <h3>Khada Masala</h3>
+                    <p class="product-hindi">खडा मसाला</p>
+                    <p class="product-short">
+                        Whole spices blend for rich, authentic flavour.
+                    </p>
+                    <div class="product-btns">
+                        <button class="btn-details"
+                            onclick="openModal('khada')">
+                            Product Details
+                        </button>
+                        <a href="https://wa.me/917038237107?text=Khada%20Masala%20order%20karna%20hai"
+                           target="_blank" class="btn-order">Order</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. Special Chicken Masala -->
+            <div class="product-card featured" data-product="chicken">
+                <div class="product-img chicken">
+                    <img src="images/chicken-masala.png"
+                         alt="Anashri Special Chicken Masala">
+                    <span class="badge gold">Special</span>
+                </div>
+
+                <div class="product-info">
+                    <h3>Special Chicken Masala</h3>
+                    <p class="product-hindi">स्पेशल चिकन मसाला</p>
+                    <p class="product-short">
+                        Secret blend for restaurant-style chicken curry at home.
+                    </p>
+                    <div class="product-btns">
+                        <button class="btn-details"
+                            onclick="openModal('chicken')">
+                            Product Details
+                        </button>
+                        <a href="https://wa.me/917038237107?text=Special%20Chicken%20Masala%20order%20karna%20hai"
+                           target="_blank" class="btn-order">Order</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+    <!-- PRODUCT DETAILS MODAL -->
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeModal()">&times;</span>
+            <div class="modal-body" id="modalBody">
+                <!-- Content will be injected by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <div class="container about-container">
+            <div class="about-content">
+                <p class="section-subtitle">Our Story</p>
+                <h2 class="section-title">Anashri Food <span>Products</span></h2>
+                <div class="title-line left"></div>
+                <p>
+                    Hum Amravati, Maharashtra se hain. Anashri Food Products ek MSME registered 
+                    manufacturing unit hai (UDYAM-MH-03-0156995). Hum khud apne masale 
+                    bilkul natural paddhati se banate hain.
+                </p>
+                <p>
+                    Hamara lakshya simple hai — jab aap Anashri masale use karo, to Vidarbha ki 
+                    yaad, aapulki, parampara aur asli ghar jaisa swaad mehsoos ho.
+                </p>
+                <div class="about-badges">
+                    <div class="badge-item"><i class="fas fa-certificate"></i> MSME Registered</div>
+                    <div class="badge-item"><i class="fas fa-shield-alt"></i> FSSAI</div>
+                    <div class="badge-item"><i class="fas fa-industry"></i> Self Manufacturing</div>
+                </div>
+            </div>
+            <div class="about-image">
+                <div class="about-box">
+                    <h3>Registered Details</h3>
+                    <p><strong>Enterprise:</strong> ANASHRI FOOD PRODUCTS</p>
+                    <p><strong>Type:</strong> Micro Enterprise</p>
+                    <p><strong>Activity:</strong> Grinding & Processing of Spices</p>
+                    <p><strong>UDYAM No:</strong> UDYAM-MH-03-0156995</p>
+                    <p><strong>Location:</strong> Amravati, Maharashtra – 444603</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUALITY -->
+    <section class="quality" id="quality">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">Why Choose Us</p>
+                <h2 class="section-title">Our <span>Promise</span></h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="quality-grid">
+                <div class="quality-card">
+                    <div class="q-icon"><i class="fas fa-leaf"></i></div>
+                    <h3>100% Natural</h3>
+                    <p>No artificial colours, no chemicals. Only pure spices.</p>
+                </div>
+                <div class="quality-card">
+                    <div class="q-icon"><i class="fas fa-hands-wash"></i></div>
+                    <h3>Hygienic Packaging</h3>
+                    <p>Every packet is clean, airtight and carefully packed.</p>
+                </div>
+                <div class="quality-card">
+                    <div class="q-icon"><i class="fas fa-balance-scale"></i></div>
+                    <h3>Consistent Quality</h3>
+                    <p>Same quality in every packet – no compromise.</p>
+                </div>
+                <div class="quality-card">
+                    <div class="q-icon"><i class="fas fa-home"></i></div>
+                    <h3>Vidarbha Taste</h3>
+                    <p>Tradition, belonging and home-like flavour in every spoon.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW TO ORDER -->
+    <section class="order" id="order">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">Easy Process</p>
+                <h2 class="section-title">Order <span>Kaise Karein</span></h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="order-steps">
+                <div class="step">
+                    <div class="step-num">1</div>
+                    <h3>WhatsApp / Call</h3>
+                    <p>7038237107 pe message ya call karein. Product aur quantity bataiye.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">2</div>
+                    <h3>Confirm</h3>
+                    <p>Hum price, packet size (100g/250g/500g) aur delivery details confirm karenge.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">3</div>
+                    <h3>Payment</h3>
+                    <p>Easy payment options. Details aapko WhatsApp pe mil jayenge.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">4</div>
+                    <h3>Delivery</h3>
+                    <p>Order carefully pack hoke aapke address tak deliver ho jayega.</p>
+                </div>
+            </div>
+            <div class="order-cta">
+                <a href="https://wa.me/917038237107" target="_blank" class="btn btn-primary large">
+                    <i class="fab fa-whatsapp"></i> WhatsApp pe Order Karein
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">Get In Touch</p>
+                <h2 class="section-title">Contact <span>Us</span></h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Anashri Food Products</h3>
+                    <p>Pure Natural Masale • Amravati, Vidarbha</p>
+
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <span>Phone / WhatsApp</span>
+                            <p><a href="tel:+917038237107">+91 7038237107</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <span>Email</span>
+                            <p><a href="mailto:anashrifoods@gmail.com">anashrifoods@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <span>Address</span>
+                            <p>Plot 168/0, Maharudra Colony,<br>Rahatgaon Road, Amravati – 444603<br>Maharashtra</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-id-card"></i>
+                        <div>
+                            <span>UDYAM Registration</span>
+                            <p>UDYAM-MH-03-0156995</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://wa.me/917038237107" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                        <a href="mailto:anashrifoods@gmail.com"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-form-box">
+                    <h3>Quick Enquiry</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Aapka Naam" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Mobile Number" required>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="" disabled selected>Product Select Karein</option>
+                                <option>Turmeric Powder (Haldi)</option>
+                                <option>Red Chilli Powder</option>
+                                <option>Coriander-Cumin Powder</option>
+                                <option>Khada Masala</option>
+                                <option>Special Chicken Masala</option>
+                                <option>Mixed / Bulk Order</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <select>
+                                <option value="" disabled selected>Packet Size</option>
+                                <option>100g</option>
+                                <option>250g</option>
+                                <option>500g</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea rows="3" placeholder="Message / Quantity"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary full">Enquiry Bhejein</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <div class="logo-circle">Aश्री</div>
+                    <div class="logo-text-group">
+                        <span class="logo-text">Anashri</span>
+                        <span class="logo-tag">अनश्री मसाले</span>
+                    </div>
+                </a>
+                <p>Pure natural spices from Amravati, Vidarbha.<br>MSME Registered • Self Manufactured</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#products">Products</a>
+                <a href="#about">About</a>
+                <a href="#order">How to Order</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p>+91 7038237107</p>
+                <p>anashrifoods@gmail.com</p>
+                <p>Amravati, Maharashtra 444603</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Anashri Food Products. All Rights Reserved. | UDYAM-MH-03-0156995</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
